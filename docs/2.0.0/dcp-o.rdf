@@ -1,0 +1,1944 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rdf:RDF
+   xmlns:dcterms="http://purl.org/dc/terms/"
+   xmlns:owl="http://www.w3.org/2002/07/owl#"
+   xmlns:prov="http://www.w3.org/ns/prov#"
+   xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+   xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+   xmlns:skos="http://www.w3.org/2004/02/skos/core#"
+   xmlns:vann="http://purl.org/vocab/vann/"
+>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#evaluationResults">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">evaluationResults</rdfs:label>
+    <rdfs:label xml:lang="ja">評価結果</rdfs:label>
+    <prov:definition xml:lang="en">An outcome of the decision about significance, value, or quality of something, based on careful study of its good and bad features.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9d78e21422464b70a2939ee81614ba6d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:nodeID="N3d85cc9c8c2143a48fe6e3cfaabf3011"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#MaintainingContactInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N6865eec5a52a42fd85693cf77960b009"/>
+    <rdfs:subClassOf rdf:nodeID="Neecfd19a64e947f4895dfe0497a7c032"/>
+    <rdfs:subClassOf rdf:nodeID="N9b7a157bb78a4e9eabedab502aacdc41"/>
+    <rdfs:subClassOf rdf:nodeID="Ne40a3b1c0e654f3ca352cf265737013b"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">MaintainingContactInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">コンタクト情報の管理</rdfs:label>
+    <prov:definition xml:lang="en">Keep up-to-date contact information for the data authors and/or the contact persons in order to facilitate connection with third-party users. Often involves managing ephemeral information that will change over time.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5933e2d9f2b1423a99e6a0bc3849a4c9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#selectionPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#ActualDataProcessing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataProcessing"/>
+    <rdfs:subClassOf rdf:nodeID="N8adf78e06c0f496784a637a135cc58bc"/>
+    <rdfs:subClassOf rdf:nodeID="Ne891fcc7e29d445295570dd26900fc05"/>
+    <rdfs:subClassOf rdf:nodeID="N1e377f47ecc64c8e827390d5833b62fc"/>
+    <rdfs:subClassOf rdf:nodeID="N7186cd3f49944e7c852bd2a9596889ff"/>
+    <rdfs:subClassOf rdf:nodeID="Nf569e3f2e58d4c87a128b6f6123a620d"/>
+    <rdfs:subClassOf rdf:nodeID="N77a214bc498644bd9bc9676efcbe0180"/>
+    <rdfs:subClassOf rdf:nodeID="N91cbfadd373242d8a32eac5087a6dd6e"/>
+    <rdfs:subClassOf rdf:nodeID="Nd1f2c4fc6a8b4e84859538962e21430b"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">ActualDataProcessing</rdfs:label>
+    <rdfs:label xml:lang="ja">実データ処理</rdfs:label>
+    <prov:definition xml:lang="en">Refers to data processing procedures performed to improve access and reusability that are performed on actual data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3f39b34245a145aa964dea9c6a33eae1">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:nodeID="N053e360ae4e84a62bae82f045157f547"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Contextualization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#MetadataProcessing"/>
+    <rdfs:subClassOf rdf:nodeID="Neb20cfc5f311442298a824ea9586b077"/>
+    <rdfs:subClassOf rdf:nodeID="Nbc90a2632a824058ac22932563d62fa7"/>
+    <rdfs:subClassOf rdf:nodeID="N1307460fbb9742c3b8c5b43afbc889ec"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Contextualization</rdfs:label>
+    <rdfs:label xml:lang="ja">コンテキストの付与</rdfs:label>
+    <prov:definition xml:lang="en">Use metadata to link the data set to related publications, dissertations, and/or projects that provide added context to how the data were generated and why.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N03ae175488f6469da1a896ad4b27d067">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#selectionPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N862f621d4df34c5ca0ea857a1eaa1e77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#repositorySystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#ActivatingMetadataBrokerage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="N7cba3aaac48a480bb59e16d52b4c0dca"/>
+    <rdfs:subClassOf rdf:nodeID="N9839f6938a3349ffb9e0f9874f606040"/>
+    <rdfs:subClassOf rdf:nodeID="N698357f494f947fbb4305e2265e8ad2b"/>
+    <rdfs:subClassOf rdf:nodeID="N1f36ae24f6684967acbc39f543213fb9"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">ActivatingMetadataBrokerage</rdfs:label>
+    <rdfs:label xml:lang="ja">メタデータ仲介の開始</rdfs:label>
+    <prov:definition xml:lang="en">Active dissemination of a data set’s metadata to search and discovery services (e.g., article databases, catalogs, web-based indexes) for federated search and discovery.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff79b04afa314c7e86414f629c7793c8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#sourceCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#curatedData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchData"/>
+    <rdfs:subClassOf rdf:nodeID="N32a670499b334249a74b309972ea236b"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">curatedData</rdfs:label>
+    <rdfs:label xml:lang="ja">キュレーション済みデータ</rdfs:label>
+    <prov:definition xml:lang="en">Research data curated according to configured data curation policies.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7186cd3f49944e7c852bd2a9596889ff">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataProcessingPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd155329640ab4d7cbbf11812c6d65106">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#metadataSchema"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd1f2c4fc6a8b4e84859538962e21430b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neb20cfc5f311442298a824ea9586b077">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#linkingInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#TrackingUseAnalytics">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N1ec37d52793946f4b8a4d2bc3a5c5675"/>
+    <rdfs:subClassOf rdf:nodeID="N6713ceae9b204b38837b28a1e9522cde"/>
+    <rdfs:subClassOf rdf:nodeID="Na4df9657b5a44322b9249badece6abf4"/>
+    <rdfs:subClassOf rdf:nodeID="N057c9dd6eb1b454d8ba8c123cc3fe4ae"/>
+    <rdfs:subClassOf rdf:nodeID="Nda7a4897ffb446e2b9937c787148202e"/>
+    <rdfs:subClassOf rdf:nodeID="N6a6b5de9aaa947b19a9159ac89002bbb"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">TrackingUseAnalytics</rdfs:label>
+    <rdfs:label xml:lang="ja">利用状況の追跡</rdfs:label>
+    <prov:definition xml:lang="en">Monitor and record how often data are viewed, requested, and/or downloaded. Track and report reuse metrics, such as data citations and impact measures for the data over time.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6e3eeddb425f4615bee2956d7e2891cd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N057c9dd6eb1b454d8ba8c123cc3fe4ae">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Deidentification">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Deidentification</rdfs:label>
+    <rdfs:label xml:lang="ja">匿名化</rdfs:label>
+    <prov:definition xml:lang="en">Redacting or removing personally identifiable or protected information (e.g., sensitive geographic locations) from a dataset prior to sharing with third-parties.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataEvaluation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataCurationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N8c2d001a5ef54f7e890cc93886a3d1d7"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataEvaluation</rdfs:label>
+    <rdfs:label xml:lang="ja">データ評価</rdfs:label>
+    <prov:definition xml:lang="en">The process of judging or calculating the quality, importance, amount, or value of research data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a6b5de9aaa947b19a9159ac89002bbb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#usageResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc5aa6bed0a1b42b289d16a74be6c69f7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#documentationPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neecfd19a64e947f4895dfe0497a7c032">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Authentication">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Appraisal"/>
+    <rdfs:subClassOf rdf:nodeID="N93da523a0c9c434d801794b12bfe559b"/>
+    <rdfs:subClassOf rdf:nodeID="N235766e33dca4e6fae2cf2d24ac9bdaa"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Authentication</rdfs:label>
+    <rdfs:label xml:lang="ja">認証</rdfs:label>
+    <prov:definition xml:lang="en">The process of confirming the identity of a person, generally the depositor, who is contributing data to the data repository. (e.g., password authentication or authorization via digital signature). Used for tracking provenance of the data files.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#linkingInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">linkingInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">リンク情報</rdfs:label>
+    <prov:definition xml:lang="en">Information about some contextual linkage such as related publications, dissertations, and/or projects that provide added context to how the data were generated and why.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d26f0f13bb0402797291558d3ed16a4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#softwareRegistry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#AllowingFileDownload">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="Nd7d6601fba3e4c3789d337f49629960e"/>
+    <rdfs:subClassOf rdf:nodeID="Necd8b482d8b147f9a64add4483750c50"/>
+    <rdfs:subClassOf rdf:nodeID="N06ae5e84be0549558c769a2e1ec86ccb"/>
+    <rdfs:subClassOf rdf:nodeID="Nd4340f74d4c44cb78b3a3af63aba130d"/>
+    <rdfs:subClassOf rdf:nodeID="N09fa1bcba2ee40c2962c117095b49fa7"/>
+    <rdfs:subClassOf rdf:nodeID="N862f621d4df34c5ca0ea857a1eaa1e77"/>
+    <rdfs:subClassOf rdf:nodeID="N6dea22f7ebde46f786555baff67c1253"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">AllowingFileDownload</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイルダウンロードの許可</rdfs:label>
+    <prov:definition xml:lang="en">Allow access to the data materials by authorized third parties.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N963929c1136744c696b0293beefbb3e8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#FileValidation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Appraisal"/>
+    <rdfs:subClassOf rdf:nodeID="N6ab50dc2094e4d32a70801dc3f55202b"/>
+    <rdfs:subClassOf rdf:nodeID="Nde8e8583794d4b33b9ee22f618f0e115"/>
+    <rdfs:subClassOf rdf:nodeID="Ndc77c2de2f7246caaf265376f8529c88"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">FileValidation</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイル検証</rdfs:label>
+    <prov:definition xml:lang="en">A computational process to ensure that the intended data transfer to a repository was perfect and complete using means such as generating and validating file checksums (e.g., test if a digital file has changed at the bit level) and format validation to ensure that file types match their extensions.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Versioning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="Nb06fab05750c4edfb9339ea1f46cc2d8"/>
+    <rdfs:subClassOf rdf:nodeID="N8bd6900552924730affc82188337e8ce"/>
+    <rdfs:subClassOf rdf:nodeID="N7cb8cb84862f4909861429cc4f6d3a5e"/>
+    <rdfs:subClassOf rdf:nodeID="Nb97ffa0e4d6044adb59f71a02f1f1ff9"/>
+    <rdfs:subClassOf rdf:nodeID="Nf956d5629b1e49c1abd2a9e70473f370"/>
+    <rdfs:subClassOf rdf:nodeID="N6b5efb6dcb96457cb57af6616e0904e8"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Versioning</rdfs:label>
+    <rdfs:label xml:lang="ja">バージョン管理</rdfs:label>
+    <prov:definition xml:lang="en">Describe appropriate version information that includes metadata describing the version history and any changes made for each version according to a certain mechanism.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#sourceCode">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">sourceCode</rdfs:label>
+    <rdfs:label xml:lang="ja">ソースコード</rdfs:label>
+    <prov:definition xml:lang="en">A series of computer instructions written in some human readable computer language, usually stored in a text file.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#MetadataProcessing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataProcessing"/>
+    <rdfs:subClassOf rdf:nodeID="N174370c702284e14b8d51787a67b5e1a"/>
+    <rdfs:subClassOf rdf:nodeID="Nd155329640ab4d7cbbf11812c6d65106"/>
+    <rdfs:subClassOf rdf:nodeID="Ne30f085301d0488c8b1109414eb9435b"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">MetadataProcessing</rdfs:label>
+    <rdfs:label xml:lang="ja">メタデータ処理</rdfs:label>
+    <prov:definition xml:lang="en">Refers to data processing procedures performed to improve access and reusability that are performed on metadata.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#RiskManagement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Appraisal"/>
+    <rdfs:subClassOf rdf:nodeID="Nb9045b27d91c4d0e90813ba4442c8e15"/>
+    <rdfs:subClassOf rdf:nodeID="N9d78e21422464b70a2939ee81614ba6d"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/dcp-o#Selection"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">RiskManagement</rdfs:label>
+    <rdfs:label xml:lang="ja">リスクマネジメント</rdfs:label>
+    <prov:definition xml:lang="en">The process of reviewing data for known risks such as confidentiality issues inherent to human subjects data, sensitive information (e.g., sexual histories, credit card information) or data regulated by law (e.g. HIPAA, FERPA) and taking actions to reject or facilitate remediation (e.g., de-identification services) when necessary.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataVisualization">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataVisualization</rdfs:label>
+    <rdfs:label xml:lang="ja">データ可視化</rdfs:label>
+    <prov:definition xml:lang="en">To visualize a dataset used for identifying patterns, detecting errors, and/or demonstrating the extent of a dataset to third party users.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8e56a860b9024da8ac5d6c7cdb887258">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#metadata"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6edb09fc2ad84e0a9d637a7ff17fca2c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#accessRightsInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">accessRightsInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">アクセス権情報</rdfs:label>
+    <prov:definition xml:lang="en">Generally means use permission/prohibition, obligations, and constraints based on the types of research data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#TechnologyMonitoringAndRefreshing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N7533f704a0e14ea080c884b1521c760c"/>
+    <rdfs:subClassOf rdf:nodeID="Na2664f6c431c488c9a2a7e77dad5b701"/>
+    <rdfs:subClassOf rdf:nodeID="N49e206a4986244d6b22d70401d40fb51"/>
+    <rdfs:subClassOf rdf:nodeID="N6b57cb5c76294276b6896f0e0814a2a8"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">TechnologyMonitoringAndRefreshing</rdfs:label>
+    <rdfs:label xml:lang="ja">技術動向のモニタリング・更新</rdfs:label>
+    <prov:definition xml:lang="en">Formal, periodic review and assessment to ensure responsiveness to technological developments and evolving requirements of the digital infrastructure and hardware storing the data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6ab50dc2094e4d32a70801dc3f55202b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#fileValidationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#metadataSchema">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationResources"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">metadataSchema</rdfs:label>
+    <rdfs:label xml:lang="ja">メタデータスキーマ</rdfs:label>
+    <prov:definition xml:lang="en">A set of metadata elements, their relations and constraints, defined with a specific goal, in a specific context.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/title">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Ontology"/>
+    <owl:versionIRI rdf:resource="https://w3id.org/dcp-o/2.0.0"/>
+    <owl:imports rdf:resource="http://www.w3.org/ns/prov-o-20130430"/>
+    <owl:imports rdf:resource="http://xmlns.com/foaf/0.1/"/>
+    <rdfs:label xml:lang="en">Data Curation Process Ontology (dcp-o)</rdfs:label>
+    <dcterms:title xml:lang="en">Data Curation Process Ontology</dcterms:title>
+    <rdfs:comment xml:lang="en">The Data Curation Process ontology (dcp-o) represents the theoretical lifecycle of data curation activities across the field. This ontology covers a domain for representing potential and completed data curation activities. Semantic interoperability in the research process is essential in facilitating interpretation and access to research data, and this ontology plays a vital role in achieving mutual understanding across the field. The description of this ontology is based on the vocabulary of the PROV ontology (https://www.w3.org/TR/prov-o/) endorsed by W3C. This ontology was developed as part of research activities at the National Institute of Informatics, Japan.</rdfs:comment>
+    <dcterms:description xml:lang="en">The Data Curation Process ontology (dcp-o) represents the theoretical lifecycle of data curation activities across the field. This ontology covers a domain for representing potential and completed data curation activities. Semantic interoperability in the research process is essential in facilitating interpretation and access to research data, and this ontology plays a vital role in achieving mutual understanding across the field. The description of this ontology is based on the vocabulary of the PROV ontology (https://www.w3.org/TR/prov-o/) endorsed by W3C. This ontology was developed as part of research activities at the National Institute of Informatics, Japan.</dcterms:description>
+    <dcterms:creator rdf:resource="https://orcid.org/0000-0002-7280-3342"/>
+    <dcterms:publisher xml:lang="en">National Institute of Informatics</dcterms:publisher>
+    <dcterms:license rdf:resource="https://creativecommons.org/publicdomain/zero/1.0/"/>
+    <dcterms:modified rdf:datatype="http://www.w3.org/2001/XMLSchema#date">2026-12-02</dcterms:modified>
+    <dcterms:bibliographicCitation>Minamiyama Y, Takeda H, Hayashi M, Asaoka M, Yamaji K (2024). A study on formalizing the knowledge of data curation activities across different fields. PLoS ONE 19(4): e0301772. https://doi.org/10.1371/journal.pone.0301772</dcterms:bibliographicCitation>
+    <vann:preferredNamespacePrefix>dcp</vann:preferredNamespacePrefix>
+    <vann:preferredNamespaceUri rdf:datatype="http://www.w3.org/2001/XMLSchema#anyURI">https://w3id.org/dcp-o#</vann:preferredNamespaceUri>
+    <owl:priorVersion rdf:resource="http://www.semanticweb.org/2022/04/data-curation-process/1.1.1"/>
+    <owl:versionInfo>2.0.0</owl:versionInfo>
+    <skos:changeNote xml:lang="en">Changes in v.2.0.0
+- Moved the namespace from http://www.semanticweb.org/2022/04/data-curation-process to https://w3id.org/dcp-o (class IRIs: https://w3id.org/dcp-o#ClassName). rdfs:isDefinedBy now points to the new ontology IRI.
+- Class IRIs keep their local names from v.1.1.1: Activity classes in UpperCamelCase, Entity and Role classes in lowerCamelCase. Only the namespace part changes.
+- Added language tags: English rdfs:label and prov:definition are tagged @en; the Japanese labels formerly given as skos:altLabel are now rdfs:label@ja.
+- RegisteringSoftware: replaced the misuse of prov:Revision (a class in PROV-O) as an object property with prov:generated some softwareRegistry.
+- Appraisal: the role restriction now requires an agent playing administrator OR dataCurator (ObjectUnionOf) instead of both at once (ObjectIntersectionOf).
+- Added ontology metadata: dcterms:title, dcterms:description, dcterms:creator, dcterms:license, dcterms:modified, vann:preferredNamespacePrefix, vann:preferredNamespaceUri, owl:priorVersion.
+
+Changes in v.1.1
+- Added labels and definitions to all described classes (Activity, Agent, Entity).
+Removed the following three Activity classes to be treated as properties: SettingTermsOfUse, Embargo, and ProvidingRestrictedAccess.
+- Changed the development policy regarding Agent classes; v.1.1 represented by a combination of the defined Agent class (Organization, Person, SoftwareAgent) and some asserted Role as "dataCurationContributor." In line with this change, we defined "hadRole" as a sub-property of "qualifiedAssociation."
+- Re-organized all Entity classes according to the newly-added labels and descriptions. They roughly divided into three categories: researchObject, dataCurationResources, and accessRightsInformation.
+- Modified the following four class IRIs: Restructure to DataRestructuring, FileInventoryOrManifest to FileInspection, FormulateSuccessionPlanning to SuccessionPlanning, and DepositAgreement to DepositingAgreement.</skos:changeNote>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N81a37bcd68924fc182b7d12ac58d5b16">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#ChainOfCustody">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataProcessing"/>
+    <rdfs:subClassOf rdf:nodeID="N7032f548ef884dd9949e5095c2bfd23e"/>
+    <rdfs:subClassOf rdf:nodeID="Nb7d3c92e5d9b4e9580d697698f785944"/>
+    <rdfs:subClassOf rdf:nodeID="N804df14afd26484fa7b1c378af49251b"/>
+    <rdfs:subClassOf rdf:nodeID="Ne57b8d1021d742aaaf912b41c3c43535"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">ChainOfCustody</rdfs:label>
+    <rdfs:label xml:lang="ja">証拠保全</rdfs:label>
+    <prov:definition xml:lang="en">Intentional recording of provenance metadata of the files (e.g., metadata about who created the file, when it was last edited, etc.) in order to preserve file authenticity when data are transferred to third-parties.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba7cbc0ae6cd48a38694e757715ea2c0">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#RegisteringSoftware">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N7f32a49b9cee473b86cf1c4615d19f09"/>
+    <rdfs:subClassOf rdf:nodeID="N145af737f8c5497e906d5ed59ae09f41"/>
+    <rdfs:subClassOf rdf:nodeID="Nff79b04afa314c7e86414f629c7793c8"/>
+    <rdfs:subClassOf rdf:nodeID="N963929c1136744c696b0293beefbb3e8"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">RegisteringSoftware</rdfs:label>
+    <rdfs:label xml:lang="ja">ソフトウェアの登録</rdfs:label>
+    <prov:definition xml:lang="en">Maintain copies of modern and obsolete versions of software (and any relevant code libraries) so that data may be opened/used overtime.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf840757c3b194ab59ef897d4e5262436">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N031967bd6d2b4b78a052e635142fa051">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/primaryTopic"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef46c84e847547c4804c6382af746839">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#metadata">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+    <rdfs:subClassOf rdf:nodeID="N031967bd6d2b4b78a052e635142fa051"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">metadata</rdfs:label>
+    <rdfs:label xml:lang="ja">メタデータ</rdfs:label>
+    <prov:definition xml:lang="en">Information about a data set that is structured (often in machine-readable format) for purposes of search and retrieval. Metadata elements may include basic information (e.g. title, author, date created, etc.) and/or specific elements inherent to datasets (e.g., spatial coverage, time periods).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N714f5c094fcf44caa44107f963524ec8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3eb2fcd69d9f4604beb93409167eaf9f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#indexingInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#successionPlan">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationPolicy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">successionPlan</rdfs:label>
+    <rdfs:label xml:lang="ja">サクセッションプラン</rdfs:label>
+    <prov:definition xml:lang="en">Plan for contingency, and/or escrow arrangements, in the case that the repository (or other entity responsible) ceases to operate or the institution substantially changes its scope.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne4646cb4802c496e86fa10f34ef3149d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2e664eb8b8d84714af583e66c1a4e8bb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Person"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DepositingAgreement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Ingest"/>
+    <rdfs:subClassOf rdf:nodeID="N03ae175488f6469da1a896ad4b27d067"/>
+    <rdfs:subClassOf rdf:nodeID="N717916649c3e4193b337876ece234871"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DepositingAgreement</rdfs:label>
+    <rdfs:label xml:lang="ja">合意書の寄託</rdfs:label>
+    <prov:definition xml:lang="en">A process of depositing agreements which is the certification by the data author (or depositor) that the data conform to all policies and conditions (e.g., do not violate any legal restrictions placed on the data) and are fit for deposit into the repository. A deposit agreement may also include rights transfer to the repository for ongoing stewardship.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#citationInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">citationInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">引用情報</rdfs:label>
+    <prov:definition xml:lang="en">A recommended bibliographic citation for a dataset to enable appropriate attribution by third-party users.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a31d21f4eaf43d1a693dbeb6cdc97b8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#metadata"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataCurator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataCurator</rdfs:label>
+    <rdfs:label xml:lang="ja">データキュレータ</rdfs:label>
+    <prov:definition xml:lang="en">Person tasked with reviewing, enhancing, cleaning, or standardizing metadata and the associated data submitted for storage, use, and maintenance within a repository.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Selection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Appraisal"/>
+    <rdfs:subClassOf rdf:nodeID="N7ab99d2c596b4e19a05a31db2bf3bb8c"/>
+    <rdfs:subClassOf rdf:nodeID="N0d56c94978fc44e49af245333c5b97b9"/>
+    <rdfs:subClassOf rdf:nodeID="Ncf179b0285b54ccbb2827e43d6048ef6"/>
+    <rdfs:subClassOf rdf:nodeID="Nbaf55c1010ab47839187421b4258f25a"/>
+    <rdfs:subClassOf rdf:nodeID="N5933e2d9f2b1423a99e6a0bc3849a4c9"/>
+    <rdfs:subClassOf rdf:nodeID="Ndd254dc33d8745a8b42c1562e7914c4c"/>
+    <rdfs:subClassOf rdf:nodeID="Nf6259f9bf3f144c081c6e6629210cd77"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Selection</rdfs:label>
+    <rdfs:label xml:lang="ja">選定</rdfs:label>
+    <prov:definition xml:lang="en">The process of a successful appraisal. The data are determined appropriate for acceptance and ingest into the repository according to local collection policy and practice.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbaf55c1010ab47839187421b4258f25a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#fileValidationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7cba3aaac48a480bb59e16d52b4c0dca">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#indexingInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0990f6eed9434aaa9a6331db47b129e9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#indexingInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#GeneratingFulltextIndexing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="Nd20479ae938643e582aafc6125649f24"/>
+    <rdfs:subClassOf rdf:nodeID="N66e5c956c54d47938df6d3c08be2dea7"/>
+    <rdfs:subClassOf rdf:nodeID="Ne89bf69f94e04d609cfb0ca57cd74df4"/>
+    <rdfs:subClassOf rdf:nodeID="Nf840757c3b194ab59ef897d4e5262436"/>
+    <rdfs:subClassOf rdf:nodeID="Ncb61f8e21af643c59c49de39ec9b8b81"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">GeneratingFulltextIndexing</rdfs:label>
+    <rdfs:label xml:lang="ja">フルテキストインデクシング生成</rdfs:label>
+    <prov:definition xml:lang="en">Enhance the data for discovery purposes by generating search-engine-optimized formats of the text inherent to the data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Ingest">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataCurationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N0576f4d006134485b3d8912d6a2c18fb"/>
+    <rdfs:subClassOf rdf:nodeID="Nc14aadf20460462a9626c9c9e9325b5b"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Ingest</rdfs:label>
+    <rdfs:label xml:lang="ja">インジェスト</rdfs:label>
+    <prov:definition xml:lang="en">The process of turning a Submission Information Package (SIP) into an Archival Information Package (AIP), i.e. putting data into a digital archive (OAIS term)</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#termsOfUse">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#accessRightsInformation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">termsOfUse</rdfs:label>
+    <rdfs:label xml:lang="ja">利用条件</rdfs:label>
+    <prov:definition xml:lang="en">Agreement between a rights holder and a data user regarding the access and reuse of a target research object. External constraints subject to risk management are not included in this term.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#QualityAssurance">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataEvaluation"/>
+    <rdfs:subClassOf rdf:nodeID="N64b798e2711b43688a9ba6d46f2c67e3"/>
+    <rdfs:subClassOf rdf:nodeID="N80ec8331c9ac48a2b3b37959a3d76474"/>
+    <rdfs:subClassOf rdf:nodeID="N66c217ccb7884a8884a085e3df2c5087"/>
+    <rdfs:subClassOf rdf:nodeID="N6a19081ab0534c838ed49c450d359bfe"/>
+    <rdfs:subClassOf rdf:nodeID="N0ed04a88d4f84d1b8be1c191d6d06103"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">QualityAssurance</rdfs:label>
+    <rdfs:label xml:lang="ja">品質保証</rdfs:label>
+    <prov:definition xml:lang="en">Ensure that all documentation and metadata are comprehensive and complete. Example actions might include: open and run the data files; inspect the contents in order to validate, clean, and/or enhance data for future use; look for missing documentation about codes used, the significance of “null” and “blank” values, or unclear acronyms.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#peerReviewer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">peerReviewer</rdfs:label>
+    <rdfs:label xml:lang="ja">査読者</rdfs:label>
+    <prov:definition xml:lang="en">The reviewer of a data set by an expert with similar credentials and subject knowledge as the data creator.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#visualizedData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchData"/>
+    <rdfs:subClassOf rdf:nodeID="Nc131a2d5b5e24a16953a30142ddb58d8"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">visualizedData</rdfs:label>
+    <rdfs:label xml:lang="ja">可視化データ</rdfs:label>
+    <prov:definition xml:lang="en">The presentation of pictorial and/or graphical representations of a research data used to identify patterns, detect errors, and/or demonstrate the extent of a data set to third party users.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#externalServiceProvider">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">externalServiceProvider</rdfs:label>
+    <rdfs:label xml:lang="ja">外部サービスプロバイダ</rdfs:label>
+    <prov:definition xml:lang="en">An agent that connects to a repository system to provide external services such as search and access management.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nde8e8583794d4b33b9ee22f618f0e115">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#sourceCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#FileFormatTransformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">FileFormatTransformation</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイルフォーマット変換</rdfs:label>
+    <prov:definition xml:lang="en">Transform files into open, non-proprietary file formats that broaden the potential for long-term reuse and ensure that additional preservation actions might be taken in the future.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7adce26de51c45d59fb46e9293487037">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6865eec5a52a42fd85693cf77960b009">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#influenced"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#contactInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#CeaseDataCuration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="Nff19541ae25d4fb58b7db29de28a3f74"/>
+    <rdfs:subClassOf rdf:nodeID="N008fa54b42994210bba09c543684da8b"/>
+    <rdfs:subClassOf rdf:nodeID="N0f694585529147898535949506319e72"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">CeaseDataCuration</rdfs:label>
+    <rdfs:label xml:lang="ja">データキュレーションの中止</rdfs:label>
+    <prov:definition xml:lang="en">Plan for any contingencies that will ultimately terminate access to the data. For example, providing tombstones or metadata records for data that have been deselected and removed from stewardship.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf6259f9bf3f144c081c6e6629210cd77">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#selectionResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N235766e33dca4e6fae2cf2d24ac9bdaa">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#contactInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#administrator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">administrator</rdfs:label>
+    <rdfs:label xml:lang="ja">管理者</rdfs:label>
+    <prov:definition xml:lang="en">A person who manage a set of data curation activities.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na4df9657b5a44322b9249badece6abf4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#fileLocation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">fileLocation</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイルの場所</rdfs:label>
+    <prov:definition xml:lang="en">A location of an identifiable place for any of research object. In repositories, it is almost always represented by a unique URI.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#SecuringStorage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N9fbe8d962b1a444297c428d8b7932f36"/>
+    <rdfs:subClassOf rdf:nodeID="Nd51221f3876945fba5ae31323144abcd"/>
+    <rdfs:subClassOf rdf:nodeID="N714f5c094fcf44caa44107f963524ec8"/>
+    <rdfs:subClassOf rdf:nodeID="Nb819cad3eb184a9aa210421facc76763"/>
+    <rdfs:subClassOf rdf:nodeID="Neecae987ccd14c81afdbe117709b4f56"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">SecuringStorage</rdfs:label>
+    <rdfs:label xml:lang="ja">ストレージの確保</rdfs:label>
+    <prov:definition xml:lang="en">Data files are properly stored in a well-configured (in terms of hardware and software) storage environment that is routinely backed-up and physically protected. Perform routine fixity checks (to detect degradation or loss) and provide recovery services as needed.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#researchData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">researchData</rdfs:label>
+    <rdfs:label xml:lang="ja">研究データ</rdfs:label>
+    <prov:definition xml:lang="en">Data that are used as primary sources to support technical or scientific enquiry, research, scholarship, or artistic activity, and that are used as evidence in the research process and/or are commonly accepted in the research community as necessary to validate research findings and results. All other digital and non-digital content have the potential of becoming research data. Research data may be experimental data, observational data, operational data, third party data, public sector data, monitoring data, processed data, or repurposed data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#authenticationResults">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">authenticationResults</rdfs:label>
+    <rdfs:label xml:lang="ja">認証結果</rdfs:label>
+    <prov:definition xml:lang="en">A pass/fail judgment of confirming the identity of a person, generally the depositor, who is contributing data to the data repository.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#SuccessionPlanning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N7380cc74f9fc4beb913fee8d2255f384"/>
+    <rdfs:subClassOf rdf:nodeID="Ncb92150e6d274169ad02ac4e34761d74"/>
+    <rdfs:subClassOf rdf:nodeID="N2e664eb8b8d84714af583e66c1a4e8bb"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">SuccessionPlanning</rdfs:label>
+    <rdfs:label xml:lang="ja">サクセッションプランニング</rdfs:label>
+    <prov:definition xml:lang="en">Planning for contingency, and/or escrow arrangements, in the case that the repository (or other entity responsible) ceases to operate or the institution substantially changes its scope.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#curationRecord">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+    <rdfs:subClassOf rdf:nodeID="N1beee8c142be4f2ca0fba19626d33765"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">curationRecord</rdfs:label>
+    <rdfs:label xml:lang="ja">キュレーション記録</rdfs:label>
+    <prov:definition xml:lang="en">A written record of any changes made to the data during the curation process and by whom. File is often preserved as part of the overall record.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Appraisal">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataCurationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="Ne4392114d87b44f8be21df3ce4bd2264"/>
+    <rdfs:subClassOf rdf:nodeID="N3f39b34245a145aa964dea9c6a33eae1"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Appraisal</rdfs:label>
+    <rdfs:label xml:lang="ja">鑑定評価</rdfs:label>
+    <prov:definition xml:lang="en">Appraisal is the process whereby some records are selected for retention, others (the great majority) are deemed of insufficient value to justify permanent retention.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#RightsManagement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Appraisal"/>
+    <rdfs:subClassOf rdf:nodeID="N79e77e76d118451f87ff6792219e65e8"/>
+    <rdfs:subClassOf rdf:nodeID="Nef46c84e847547c4804c6382af746839"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">RightsManagement</rdfs:label>
+    <rdfs:label xml:lang="ja">ライツマネジメント</rdfs:label>
+    <prov:definition xml:lang="en">The process of tracking and managing ownership and copyright inherent to a data set as well as monitoring conditions and policies for access and reuse (e.g., licenses and data use agreements).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf956d5629b1e49c1abd2a9e70473f370">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#versionInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0f694585529147898535949506319e72">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1199b291b434479caa8265d5f0248488">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#influenced"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#fileValidationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#repositorySystem">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">repositorySystem</rdfs:label>
+    <rdfs:label xml:lang="ja">リポジトリシステム</rdfs:label>
+    <prov:definition xml:lang="en">A computer system in which information may be stored.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#CodeReview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataEvaluation"/>
+    <rdfs:subClassOf rdf:nodeID="N7adce26de51c45d59fb46e9293487037"/>
+    <rdfs:subClassOf rdf:nodeID="N1c902e361c5c477cbb7dbc17179c0b84"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">CodeReview</rdfs:label>
+    <rdfs:label xml:lang="ja">コードレビュー</rdfs:label>
+    <prov:definition xml:lang="en">Run and validate computer code (e.g., look for missing files and/or errors) in order to find mistakes overlooked in the initial development phase, improving the overall quality of software.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N865cbeadb9f1430ab171c0fdd62de92e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd7d6601fba3e4c3789d337f49629960e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#versionInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#FileAuditing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N1199b291b434479caa8265d5f0248488"/>
+    <rdfs:subClassOf rdf:nodeID="N6e3eeddb425f4615bee2956d7e2891cd"/>
+    <rdfs:subClassOf rdf:nodeID="Nd4e7ec49bc474718b029757d9a5d0727"/>
+    <rdfs:subClassOf rdf:nodeID="N865cbeadb9f1430ab171c0fdd62de92e"/>
+    <rdfs:subClassOf rdf:nodeID="N87aecf625c914c61a9837c4464f61c3b"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">FileAuditing</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイル監査</rdfs:label>
+    <prov:definition xml:lang="en">Periodic review of the digital integrity of the data files and taking action when needed to protect data from digital erosion (e.g., bitrot) and/or hardware failure.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Na2664f6c431c488c9a2a7e77dad5b701">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#technicalInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Indexing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="Ne4646cb4802c496e86fa10f34ef3149d"/>
+    <rdfs:subClassOf rdf:nodeID="Ne0cfa7a1075f48cd8ba6aa6529f661d7"/>
+    <rdfs:subClassOf rdf:nodeID="Nbf3d86b79ddd45b19e0046cf2b0bd71f"/>
+    <rdfs:subClassOf rdf:nodeID="N031f1eb2605d46c9b58657644d40cb66"/>
+    <rdfs:subClassOf rdf:nodeID="N9c78443027d74e8999fc63910901a8f2"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Indexing</rdfs:label>
+    <rdfs:label xml:lang="ja">インデックス化</rdfs:label>
+    <prov:definition xml:lang="en">Verify all metadata provided by the author and crosswalk to descriptive and administrative metadata compliant with a standard format for repository interoperability.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#technicalInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">technicalInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">技術情報</rdfs:label>
+    <prov:definition xml:lang="en">Technical information about the repository where the research object will be stored. This includes both software and hardware aspects.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3fb4b5c0be274cddb5ac0b2d9cdf7741">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#bibliographicInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataCurationContributor">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Role"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataCurationContributor</rdfs:label>
+    <rdfs:label xml:lang="ja">データキュレーション貢献者</rdfs:label>
+    <prov:definition xml:lang="en">An agent identified as contributing to the various data curation activities.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#bibliographicInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">bibliographicInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">書誌情報</rdfs:label>
+    <prov:definition xml:lang="en">Standard bibliographic metadata describing an expression of a research object. An example of bibliographic metadata for research data typically includes the creators' names, the publication year, the title of the research object, the name of the publisher, and the identifier for the research object.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N38f9ce15248146f4b33d982bc5fc3685">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N032e61d2a2e041408835cf051bc8e34d"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#GeneratingDatacitation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="Ncdbd063402d84e8d96312710eb633a18"/>
+    <rdfs:subClassOf rdf:nodeID="N41cf44e3c10340259113fc5718c016a9"/>
+    <rdfs:subClassOf rdf:nodeID="N3fb4b5c0be274cddb5ac0b2d9cdf7741"/>
+    <rdfs:subClassOf rdf:nodeID="Ned57cbaa39c84ded89ed45d91c618796"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">GeneratingDataCitation</rdfs:label>
+    <rdfs:label xml:lang="ja">データ引用情報の生成</rdfs:label>
+    <prov:definition xml:lang="en">Generating a recommended bibliographic citation for a dataset to enable appropriate attribution by third-party users.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#FileInspection">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataProcessing"/>
+    <rdfs:subClassOf rdf:nodeID="N7ec0961ad895418e8f3ade09c25d9580"/>
+    <rdfs:subClassOf rdf:nodeID="N4ceb83ab369a4d2fba0b71b6124f6307"/>
+    <rdfs:subClassOf rdf:nodeID="N075a6f67b9294d42982bbebc9a14e2bc"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">FileInspection</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイルインスペクション</rdfs:label>
+    <prov:definition xml:lang="en">The data files are inspected periodically and the number, file types (extensions), and file sizes of the data are understood and documented. Any missing, duplicate, or corrupt (e.g., unable to open) files are discovered.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#ConnectingDiscoveryServices">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="N868c987546bb4acca6827f4fb28fe28e"/>
+    <rdfs:subClassOf rdf:nodeID="N9bf1c6f97e2f44e8937c8bfa55094788"/>
+    <rdfs:subClassOf rdf:nodeID="Nb42c0993b276401491b8b29256c25ebb"/>
+    <rdfs:subClassOf rdf:nodeID="N0990f6eed9434aaa9a6331db47b129e9"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">ConnectingDiscoveryServices</rdfs:label>
+    <rdfs:label xml:lang="ja">ディスカバリサービスへの接続</rdfs:label>
+    <prov:definition xml:lang="en">To connect services that incorporate machine-based search and retrieval functionality that help users identify what data exist, where the data are located, and how can they be accessed (e.g., full-text indexing or web optimization).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Interoperability">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Interoperability</rdfs:label>
+    <rdfs:label xml:lang="ja">相互運用性</rdfs:label>
+    <prov:definition xml:lang="en">Formatting the data using a disciplinary standard for better integration with other datasets and/or systems.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0576f4d006134485b3d8912d6a2c18fb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDepositer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N64b798e2711b43688a9ba6d46f2c67e3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#landingPage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">landingPage</rdfs:label>
+    <rdfs:label xml:lang="ja">ランディングページ</rdfs:label>
+    <prov:definition xml:lang="en">A page that describes the metadata and way of access to the research object contained in the repository.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataProcessing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataCurationActivities"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataProcessing</rdfs:label>
+    <rdfs:label xml:lang="ja">データ処理</rdfs:label>
+    <prov:definition xml:lang="en">A generic concept referring to all kinds of procedures being executed on data at any point in the data life cycle.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd20479ae938643e582aafc6125649f24">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#retentionPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationPolicy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">retentionPolicy</rdfs:label>
+    <rdfs:label xml:lang="ja">保持ポリシー</rdfs:label>
+    <prov:definition xml:lang="en">An organization’s established protocol for retaining information for operational or regulatory compliance needs. The objectives of a data retention policy are to keep important information for future use or reference, to organize information so it can be searched and accessed at a later date, and to dispose of information that is no longer needed. A data retention policy must consider both the value of data over time, and regulations to which the data may be subject.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#fullTextInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">fullTextInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">フルテキスト情報</rdfs:label>
+    <prov:definition xml:lang="en">Search-engine-optimized formats of the text inherent to the research data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b57cb5c76294276b6896f0e0814a2a8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nf569e3f2e58d4c87a128b6f6123a620d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataCurator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataProcessingPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationPolicy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataProcessingPolicy</rdfs:label>
+    <rdfs:label xml:lang="ja">データ処理ポリシー</rdfs:label>
+    <prov:definition xml:lang="en">A description and definition of how data processing should be done.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce823dc0a51f4a469b6f7af7e2792d32">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataCurationActivities">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataLifecycleActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N5c8f7d2dc003428782102a937b6fc15c"/>
+    <owl:disjointWith rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataCurationActivities</rdfs:label>
+    <rdfs:label xml:lang="ja">データキュレーション活動</rdfs:label>
+    <prov:definition xml:lang="en">The encompassing work and actions taken by curators of a data repository in order to provide meaningful and enduring access to data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Migration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N05e1ed989fca461994a4c29e3c057159"/>
+    <rdfs:subClassOf rdf:nodeID="Nce823dc0a51f4a469b6f7af7e2792d32"/>
+    <rdfs:subClassOf rdf:nodeID="Nce3ed32a244046f8acd8b1256d71e367"/>
+    <rdfs:subClassOf rdf:nodeID="N7cf1d1cbb35b4dee8467b8249fa03692"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Migration</rdfs:label>
+    <rdfs:label xml:lang="ja">マイグレーション</rdfs:label>
+    <prov:definition xml:lang="en">Monitor and anticipate file format obsolescence and, as needed, transform obsolete file formats to new formats as standards and use dictate.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne4392114d87b44f8be21df3ce4bd2264">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4ceb83ab369a4d2fba0b71b6124f6307">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#usageResults">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">usageResults</rdfs:label>
+    <rdfs:label xml:lang="ja">利用結果</rdfs:label>
+    <prov:definition xml:lang="en">A number that records how many views, requests, and downloads have been made.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#persistentIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">persistentIdentifier</rdfs:label>
+    <rdfs:label xml:lang="ja">永続識別子</rdfs:label>
+    <prov:definition xml:lang="en">A persistent identifier is a long-lasting reference to a digital object that gives information about that object regardless what happens to it. Developed to address “link rot,” a persistent identifier can be resolved to provide an appropriate representation of an object whether that objects changes its online location or goes offline.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#CreatingLandingPage">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="N8e56a860b9024da8ac5d6c7cdb887258"/>
+    <rdfs:subClassOf rdf:nodeID="N7a862cd320494f31bef55252acfd3e2e"/>
+    <rdfs:subClassOf rdf:nodeID="N63e2eb44c5da48daacb8827fdd5784d4"/>
+    <rdfs:subClassOf rdf:nodeID="Nc63798495dd747598117e66138d6d6cf"/>
+    <rdfs:subClassOf rdf:nodeID="N2771fed284784736a1ecbbcda8a78ee3"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">CreatingLandingPage</rdfs:label>
+    <rdfs:label xml:lang="ja">ランディングページ作成</rdfs:label>
+    <prov:definition xml:lang="en">Creating a web page associated with some dataset or identifier.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6a19081ab0534c838ed49c450d359bfe">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#sourceCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N008fa54b42994210bba09c543684da8b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb92150e6d274169ad02ac4e34761d74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4340f74d4c44cb78b3a3af63aba130d">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#documentationPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationPolicy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">documentationPolicy</rdfs:label>
+    <rdfs:label xml:lang="ja">データ文書化ポリシー</rdfs:label>
+    <prov:definition xml:lang="en">A description and definition of how data documentation process should be done.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#researchObject">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">researchObject</rdfs:label>
+    <rdfs:label xml:lang="ja">リサーチオブジェクト</rdfs:label>
+    <prov:definition xml:lang="en">A type of digital object containing representative research entity such as research data, metadata, data document/source code, curation record, and landing page.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Documentation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Ingest"/>
+    <rdfs:subClassOf rdf:nodeID="Nc5aa6bed0a1b42b289d16a74be6c69f7"/>
+    <rdfs:subClassOf rdf:nodeID="Nbc152b2afb8641489c721f6e5b3752a7"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Documentation</rdfs:label>
+    <rdfs:label xml:lang="ja">文書化</rdfs:label>
+    <prov:definition xml:lang="en">To describe Information about any necessary information to use and understand the data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neecae987ccd14c81afdbe117709b4f56">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N63e2eb44c5da48daacb8827fdd5784d4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#MetadataGeneration">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#MetadataProcessing"/>
+    <rdfs:subClassOf rdf:nodeID="Nab57ed9450f7405b8422ca2979f2eff6"/>
+    <rdfs:subClassOf rdf:nodeID="N198bde84955f484687aa0dafc49d9064"/>
+    <rdfs:subClassOf rdf:nodeID="N489ab442c0c4422886a29e8824ed4a0e"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">MetadataGeneration</rdfs:label>
+    <rdfs:label xml:lang="ja">メタデータ生成</rdfs:label>
+    <prov:definition xml:lang="en">Generate metadata which is the Information about a dataset that is structured (often in machine-readable format) for purposes of search and retrieval. Metadata elements may include basic information (e.g. title, author, date created, etc.) and/or specific elements inherent to datasets (e.g., spatial coverage, time periods).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nda7a4897ffb446e2b9937c787148202e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7cf1d1cbb35b4dee8467b8249fa03692">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd4e7ec49bc474718b029757d9a5d0727">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1307460fbb9742c3b8c5b43afbc889ec">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N894376d73d0b4375aea9514931295d23">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#sourceCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#contactInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">contactInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">コンタクト情報</rdfs:label>
+    <prov:definition xml:lang="en">Information about a point of contact. This includes an address, phone number, or email address.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1e377f47ecc64c8e827390d5833b62fc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#fileValidationResults">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">fileValidationResults</rdfs:label>
+    <rdfs:label xml:lang="ja">ファイル検証結果</rdfs:label>
+    <prov:definition xml:lang="en">A pass/fail judgment to ensure that the intended data transfer to a repository was perfect and complete using means such as generating and validating file checksums and format validation.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N717916649c3e4193b337876ece234871">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#depositAgreement"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8bd6900552924730affc82188337e8ce">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N09fa1bcba2ee40c2962c117095b49fa7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb819cad3eb184a9aa210421facc76763">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N87aecf625c914c61a9837c4464f61c3b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasInformedBy"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#SuccessionPlanning"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N41cf44e3c10340259113fc5718c016a9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#PeerReview">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataEvaluation"/>
+    <rdfs:subClassOf rdf:nodeID="N6a31d21f4eaf43d1a693dbeb6cdc97b8"/>
+    <rdfs:subClassOf rdf:nodeID="N37eb9307990844e9a35c58d2d5226a9c"/>
+    <rdfs:subClassOf rdf:nodeID="N5f177332466e4c75aa02d0f9bf755896"/>
+    <rdfs:subClassOf rdf:nodeID="N9bfe77de1a0441d89dff6dad0a59c35a"/>
+    <rdfs:subClassOf rdf:nodeID="Nba2692ce141c4e99945f761aa5ed7330"/>
+    <rdfs:subClassOf rdf:nodeID="N6edb09fc2ad84e0a9d637a7ff17fca2c"/>
+    <rdfs:subClassOf rdf:nodeID="Nba7cbc0ae6cd48a38694e757715ea2c0"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">PeerReview</rdfs:label>
+    <rdfs:label xml:lang="ja">査読</rdfs:label>
+    <prov:definition xml:lang="en">The review of a data set by an expert with similar credentials and subject knowledge as the data creator for the purposes of validating the soundness and trustworthiness of the file contents.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8b8482ab4bae4cb6a17766701a047812">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#versionInformation"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1ec37d52793946f4b8a4d2bc3a5c5675">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2771fed284784736a1ecbbcda8a78ee3">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#landingPage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N174370c702284e14b8d51787a67b5e1a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb7d3c92e5d9b4e9580d697698f785944">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataCurator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#depositAgreement">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">depositAgreement</rdfs:label>
+    <rdfs:label xml:lang="ja">寄託合意書</rdfs:label>
+    <prov:definition xml:lang="en">The certification by the data author (or depositor) that the data conform to all policies and conditions (e.g., do not violate any legal restrictions placed on the data) and are fit for deposit into the repository.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne57b8d1021d742aaaf912b41c3c43535">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bf1c6f97e2f44e8937c8bfa55094788">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndc77c2de2f7246caaf265376f8529c88">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5c8f7d2dc003428782102a937b6fc15c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1a3e49809f4c48b39514a43349249074">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#evaluationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N198bde84955f484687aa0dafc49d9064">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#versionInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">versionInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">バージョン情報</rdfs:label>
+    <prov:definition xml:lang="en">Metadata describing the version number, history, and any changes made for each version.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N032e61d2a2e041408835cf051bc8e34d">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#dataCurator"/>
+    <rdf:rest rdf:nodeID="Nef92d90156d447148a86250b25f702f8"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncdbd063402d84e8d96312710eb633a18">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#citationInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#selectionResults">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">selectionResults</rdfs:label>
+    <rdfs:label xml:lang="ja">選定結果</rdfs:label>
+    <prov:definition xml:lang="en">A pass/fail judgment of the selection process that is determined appropriate for acceptance and ingest into the repository according to local collection policy and practice.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6dea22f7ebde46f786555baff67c1253">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#fileLocation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncf179b0285b54ccbb2827e43d6048ef6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nd51221f3876945fba5ae31323144abcd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#metadata"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nab57ed9450f7405b8422ca2979f2eff6">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:nodeID="N38f9ce15248146f4b33d982bc5fc3685"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne891fcc7e29d445295570dd26900fc05">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#influenced"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#accessRestriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N489ab442c0c4422886a29e8824ed4a0e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#bibliographicInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataRestructuring">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataRestructuring</rdfs:label>
+    <rdfs:label xml:lang="ja">データの再構成</rdfs:label>
+    <prov:definition xml:lang="en">Organize and/or reformate poorly structured data files to clarify their meaning and importance.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66e5c956c54d47938df6d3c08be2dea7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#MintingPersistentIdentifier">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPublishing"/>
+    <rdfs:subClassOf rdf:nodeID="N2c205263dcb546faa27341ff51b8486c"/>
+    <rdfs:subClassOf rdf:nodeID="N3eb2fcd69d9f4604beb93409167eaf9f"/>
+    <rdfs:subClassOf rdf:nodeID="N08c7881a3cfb4f9ba64e0dd11c0ad51c"/>
+    <rdfs:subClassOf rdf:nodeID="N242eee2fed564527ae8c63a28bcc0238"/>
+    <rdfs:subClassOf rdf:nodeID="N4f075ffd953d4ce8b0a02d621090fc87"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">MintingPersistentIdentifier</rdfs:label>
+    <rdfs:label xml:lang="ja">永続識別子の付与</rdfs:label>
+    <prov:definition xml:lang="en">To mint a permanent URL (or Uniform Resource Locator) that is monitored by an authority to ensure a stable web location for consistent citation and long-term discoverability. Provides redirection when necessary. E.g., a Digital Object Identifier or DOI.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N80ec8331c9ac48a2b3b37959a3d76474">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N05e1ed989fca461994a4c29e3c057159">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#influenced"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7a862cd320494f31bef55252acfd3e2e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#termsOfUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9fbe8d962b1a444297c428d8b7932f36">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:nodeID="N4460cc7166f941a2a21220e651903fa9"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7032f548ef884dd9949e5095c2bfd23e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7ab99d2c596b4e19a05a31db2bf3bb8c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#accessRestriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7cb8cb84862f4909861429cc4f6d3a5e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ned57cbaa39c84ded89ed45d91c618796">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#repositorySystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#provenanceInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#curationRecord"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">provenanceInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">来歴情報</rdfs:label>
+    <prov:definition xml:lang="en">Information for a data object that includes: * the person who deposited the data object in the repository, * the source of the data object, * the date when the object was deposited, and * authenticity information needed to link the data object to its original source.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataManager">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataManager</rdfs:label>
+    <rdfs:label xml:lang="ja">データ管理者</rdfs:label>
+    <prov:definition xml:lang="en">Person responsible for maintaining the finished resource</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Conversion">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Conversion</rdfs:label>
+    <rdfs:label xml:lang="ja">コンバージョン</rdfs:label>
+    <prov:definition xml:lang="en">In effort to increase the usability of a data set, the information is transferred into digital file formats (e.g., analog data keyed into a database).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4c803be5de094ddf944c566eb1284463">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataDepositer">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataDepositor</rdfs:label>
+    <rdfs:label xml:lang="ja">データ登録者</rdfs:label>
+    <prov:definition xml:lang="en">A person or an institution that have datasets to deposit.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9b7a157bb78a4e9eabedab502aacdc41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7f32a49b9cee473b86cf1c4615d19f09">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#softwareRegistry"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataDocument">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataDocument</rdfs:label>
+    <rdfs:label xml:lang="ja">データ文書</rdfs:label>
+    <prov:definition xml:lang="en">Information about any necessary information to use and understand the data. Documentation may be structured (e.g., a code book) or unstructured (e.g., a plain text “Readme” file).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nce3ed32a244046f8acd8b1256d71e367">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataCurationResources">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Entity"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataCurationResources</rdfs:label>
+    <rdfs:label xml:lang="ja">データキュレーションリソース</rdfs:label>
+    <prov:definition xml:lang="en">Resources such as schemas, tools, and policies used to implement data curation activities.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N32a670499b334249a74b309972ea236b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasDerivedFrom"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#SubmitData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#Ingest"/>
+    <rdfs:subClassOf rdf:nodeID="N894376d73d0b4375aea9514931295d23"/>
+    <rdfs:subClassOf rdf:nodeID="N4df46bc5a1cb471198db76139b32a4dd"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">SubmitData</rdfs:label>
+    <rdfs:label xml:lang="ja">データ提出</rdfs:label>
+    <prov:definition xml:lang="en">To submit data to start data curation activities.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne0cfa7a1075f48cd8ba6aa6529f661d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#linkingInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N031f1eb2605d46c9b58657644d40cb66">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#indexingInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7533f704a0e14ea080c884b1521c760c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#influenced"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#technicalInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Transcoding">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#FileFormatTransformation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Transcoding</rdfs:label>
+    <rdfs:label xml:lang="ja">トランスコーディング</rdfs:label>
+    <prov:definition xml:lang="en">With audio and video files, detect technical metadata (min resolution, audio/video codec) and encode files in ways that optimize reuse and long-term preservation actions. (E.g, Convert QuickTime files to MPEG4).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#indexingInformation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#metadata"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">indexingInformation</rdfs:label>
+    <rdfs:label xml:lang="ja">索引情報</rdfs:label>
+    <prov:definition xml:lang="en">Crosswalk information to descriptive and administrative metadata compliant with a standard format for repository interoperability.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6c278310fad3456b95b436f1072325f6">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#administrator"/>
+    <rdf:rest rdf:nodeID="Naa54703c81c6401d8ec4985b9239c602"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6b5efb6dcb96457cb57af6616e0904e8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#versionInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3a2a7835589b4b43acc9c1648448fabd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/modified">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nef92d90156d447148a86250b25f702f8">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#dataDepositer"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#accessRestriction">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#accessRightsInformation"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">accessRestriction</rdfs:label>
+    <rdfs:label xml:lang="ja">アクセス制限</rdfs:label>
+    <prov:definition xml:lang="en">Access restrictions based on privacy, security, or other policies.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespacePrefix">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#submittedData">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#researchData"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">submittedData</rdfs:label>
+    <rdfs:label xml:lang="ja">提出済みデータ</rdfs:label>
+    <prov:definition xml:lang="en">Research data submitted for data curation by the data depositor.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#selectionPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationPolicy"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">selectionPolicy</rdfs:label>
+    <rdfs:label xml:lang="ja">選定ポリシー</rdfs:label>
+    <prov:definition xml:lang="en">A description and definition of how data selection process should be done.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/ns/prov#hadRole">
+    <rdfs:subPropertyOf rdf:resource="http://www.w3.org/ns/prov#qualifiedAssociation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ncb61f8e21af643c59c49de39ec9b8b81">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#fullTextInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nba2692ce141c4e99945f761aa5ed7330">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8adf78e06c0f496784a637a135cc58bc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#visualizedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Naa54703c81c6401d8ec4985b9239c602">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#dataCurator"/>
+    <rdf:rest rdf:resource="http://www.w3.org/1999/02/22-rdf-syntax-ns#nil"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4df46bc5a1cb471198db76139b32a4dd">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9c78443027d74e8999fc63910901a8f2">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#bibliographicInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataCurationPolicy">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationResources"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataCurationPolicy</rdfs:label>
+    <rdfs:label xml:lang="ja">データキュレーションポリシー</rdfs:label>
+    <prov:definition xml:lang="en">A description and definition of how data curation processes should be done where multiple options exist for whether or not to execute, the order of execution.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N8c2d001a5ef54f7e890cc93886a3d1d7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#evaluationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataPreservationActivities">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataLifecycleActivities"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataPreservationActivities</rdfs:label>
+    <rdfs:label xml:lang="ja">データ保存活動</rdfs:label>
+    <prov:definition xml:lang="en">The series of managed activities necessary to ensure continued access to research data for as long as necessary.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N6713ceae9b204b38837b28a1e9522cde">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#landingPage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N93da523a0c9c434d801794b12bfe559b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#authenticationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb9045b27d91c4d0e90813ba4442c8e15">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#accessRestriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1beee8c142be4f2ca0fba19626d33765">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://xmlns.com/foaf/0.1/primaryTopic"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N242eee2fed564527ae8c63a28bcc0238">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#externalServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#ArrangementAndDescription">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">ArrangementAndDescription</rdfs:label>
+    <rdfs:label xml:lang="ja">配置・記述</rdfs:label>
+    <prov:definition xml:lang="en">The re-organization of files (e.g., new folder directory structure) in a dataset that may also involve the creation of new file names, file descriptions, and the recording of technical metadata inherent to the files (e.g., date last modified).</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataLifecycleActivities">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="http://www.w3.org/ns/prov#Activity"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataLifecycleActivities</rdfs:label>
+    <rdfs:label xml:lang="ja">データライフサイクル活動</rdfs:label>
+    <prov:definition xml:lang="en">Refers to all the stages in the existence of data from creation to destruction.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#dataUser">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">dataUser</rdfs:label>
+    <rdfs:label xml:lang="ja">データ利用者</rdfs:label>
+    <prov:definition xml:lang="en">A person or an institution that use datasets.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N06ae5e84be0549558c769a2e1ec86ccb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N2c205263dcb546faa27341ff51b8486c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#persistentIdentifier"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb06fab05750c4edfb9339ea1f46cc2d8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc14aadf20460462a9626c9c9e9325b5b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc131a2d5b5e24a16953a30142ddb58d8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasDerivedFrom"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:nodeID="Nbb7c9a11fff94249b60e118332e18889"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0d56c94978fc44e49af245333c5b97b9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#authenticationResults"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/vocab/vann/preferredNamespaceUri">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc90a2632a824058ac22932563d62fa7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataCurator"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nc63798495dd747598117e66138d6d6cf">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#repositorySystem"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb37e421777ae41f3b631ce80c28d45c5">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N145af737f8c5497e906d5ed59ae09f41">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#dataCurationContributor"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb8ab94794d6d4971bb939d9846acc2f5">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+    <rdf:rest rdf:nodeID="N4c803be5de094ddf944c566eb1284463"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N66c217ccb7884a8884a085e3df2c5087">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#metadata"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7380cc74f9fc4beb913fee8d2255f384">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#successionPlan"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N79e77e76d118451f87ff6792219e65e8">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#termsOfUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#Emulation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataPreservationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N3d26f0f13bb0402797291558d3ed16a4"/>
+    <rdfs:subClassOf rdf:nodeID="N3a2a7835589b4b43acc9c1648448fabd"/>
+    <rdfs:subClassOf rdf:nodeID="Nb37e421777ae41f3b631ce80c28d45c5"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">Emulation</rdfs:label>
+    <rdfs:label xml:lang="ja">エミュレーション</rdfs:label>
+    <prov:definition xml:lang="en">Provide legacy system configurations in modern equipment in order to ensure long-term usability of data. (E.g., arcade games emulated on modern web-browsers)</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1f36ae24f6684967acbc39f543213fb9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#externalServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataPublishing">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#DataCurationActivities"/>
+    <rdfs:subClassOf rdf:nodeID="N1a3e49809f4c48b39514a43349249074"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataPublishing</rdfs:label>
+    <rdfs:label xml:lang="ja">データ公開</rdfs:label>
+    <prov:definition xml:lang="en">The release of research data, associated metadata, accompanying documentation, and software code (in cases where the raw data have been processed or manipulated) for re-use and analysis in such a manner that they can be discovered on the Web and referred to in a unique and persistent way. Data publishing occurs via dedicated data repositories and/or (data) journals which ensure that the published research objects are well documented, curated, archived for the long term, interoperable, citable, quality assured and discoverable – all aspects of data publishing that are important for future reuse of data by third party end-users.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N08c7881a3cfb4f9ba64e0dd11c0ad51c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N49e206a4986244d6b22d70401d40fb51">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataManager"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N77a214bc498644bd9bc9676efcbe0180">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#curatedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9bfe77de1a0441d89dff6dad0a59c35a">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#peerReviewer"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbb7c9a11fff94249b60e118332e18889">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Nb8ab94794d6d4971bb939d9846acc2f5"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#softwareRegistry">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#dataCurationResources"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">softwareRegistry</rdfs:label>
+    <rdfs:label xml:lang="ja">ソフトウェアレジストリ</rdfs:label>
+    <prov:definition xml:lang="en">Copies of modern and obsolete versions of software (and any relevant code libraries)</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N91cbfadd373242d8a32eac5087a6dd6e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Neacef9b9bf6847019bf494eef215f13a">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+    <rdf:rest rdf:nodeID="N81a37bcd68924fc182b7d12ac58d5b16"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbc152b2afb8641489c721f6e5b3752a7">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#dataDocument"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4f075ffd953d4ce8b0a02d621090fc87">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:allValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne89bf69f94e04d609cfb0ca57cd74df4">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#submittedData"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N053e360ae4e84a62bae82f045157f547">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="N6c278310fad3456b95b436f1072325f6"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N1c902e361c5c477cbb7dbc17179c0b84">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#sourceCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/description">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#DataCleaning">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">DataCleaning</rdfs:label>
+    <rdfs:label xml:lang="ja">データクリーニング</rdfs:label>
+    <prov:definition xml:lang="en">A process used to improve data quality by detecting and correcting (or removing) defects &amp; errors in data.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ndd254dc33d8745a8b42c1562e7914c4c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#termsOfUse"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Necd8b482d8b147f9a64add4483750c50">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#accessRestriction"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N075a6f67b9294d42982bbebc9a14e2bc">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#dataCurator"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://www.w3.org/2004/02/skos/core#changeNote">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb42c0993b276401491b8b29256c25ebb">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#hadRole"/>
+    <owl:allValuesFrom rdf:resource="https://w3id.org/dcp-o#externalServiceProvider"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/license">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne30f085301d0488c8b1109414eb9435b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/publisher">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N868c987546bb4acca6827f4fb28fe28e">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#fullTextInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N37eb9307990844e9a35c58d2d5226a9c">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#provenanceInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N7ec0961ad895418e8f3ade09c25d9580">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#researchObject"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nbf3d86b79ddd45b19e0046cf2b0bd71f">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Ne40a3b1c0e654f3ca352cf265737013b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#contactInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nafc490525f6241cbaee8687aec82498b">
+    <rdf:first rdf:resource="https://w3id.org/dcp-o#fileLocation"/>
+    <rdf:rest rdf:nodeID="N8b8482ab4bae4cb6a17766701a047812"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N0ed04a88d4f84d1b8be1c191d6d06103">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://xmlns.com/foaf/0.1/primaryTopic">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#ObjectProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N698357f494f947fbb4305e2265e8ad2b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#SoftwareAgent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="https://w3id.org/dcp-o#FileRenaming">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <rdfs:subClassOf rdf:resource="https://w3id.org/dcp-o#ActualDataProcessing"/>
+    <rdfs:isDefinedBy rdf:resource="https://w3id.org/dcp-o"/>
+    <rdfs:label xml:lang="en">FileRenaming</rdfs:label>
+    <rdfs:label xml:lang="ja">リネーム</rdfs:label>
+    <prov:definition xml:lang="en">To rename files in a dataset, often to standardize and/or reflect important metadata.</prov:definition>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nff19541ae25d4fb58b7db29de28a3f74">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#retentionPolicy"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N5f177332466e4c75aa02d0f9bf755896">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#sourceCode"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N4460cc7166f941a2a21220e651903fa9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:intersectionOf rdf:nodeID="Nafc490525f6241cbaee8687aec82498b"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="Nb97ffa0e4d6044adb59f71a02f1f1ff9">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#wasAssociatedWith"/>
+    <owl:someValuesFrom rdf:resource="http://www.w3.org/ns/prov#Agent"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/bibliographicCitation">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N804df14afd26484fa7b1c378af49251b">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#generated"/>
+    <owl:minQualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:minQualifiedCardinality>
+    <owl:onClass rdf:resource="https://w3id.org/dcp-o#provenanceInformation"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N9839f6938a3349ffb9e0f9874f606040">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Restriction"/>
+    <owl:onProperty rdf:resource="http://www.w3.org/ns/prov#used"/>
+    <owl:someValuesFrom rdf:resource="https://w3id.org/dcp-o#landingPage"/>
+  </rdf:Description>
+  <rdf:Description rdf:nodeID="N3d85cc9c8c2143a48fe6e3cfaabf3011">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#Class"/>
+    <owl:unionOf rdf:nodeID="Neacef9b9bf6847019bf494eef215f13a"/>
+  </rdf:Description>
+  <rdf:Description rdf:about="http://purl.org/dc/terms/creator">
+    <rdf:type rdf:resource="http://www.w3.org/2002/07/owl#AnnotationProperty"/>
+  </rdf:Description>
+</rdf:RDF>

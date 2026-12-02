@@ -1,0 +1,43 @@
+<svg viewBox="0 0 720 320" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Core model of dcp-o: an Activity uses and generates Entities, is associated with an Agent, and has a Role">
+  <defs>
+    <marker id="arr" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5b6878"/>
+    </marker>
+  </defs>
+  <style>
+    .box { stroke-width: 1.5; }
+    .t { font: 600 15px -apple-system, "Segoe UI", Arial, sans-serif; fill: #1d2733; text-anchor: middle; }
+    .s { font: 12px -apple-system, "Segoe UI", Arial, sans-serif; fill: #5b6878; text-anchor: middle; }
+    .e { font: 12px Menlo, Consolas, monospace; fill: #1d2733; text-anchor: middle; paint-order: stroke; stroke: #fff; stroke-width: 5px; stroke-linejoin: round; }
+    line { stroke: #5b6878; stroke-width: 1.4; }
+  </style>
+  <rect class="box" x="290" y="128" width="140" height="64" rx="8" fill="#e5f0ea" stroke="#2f6f4f"/>
+  <text class="t" x="360" y="156">Activity</text>
+  <text class="s" x="360" y="175">e.g. dcp:Appraisal</text>
+
+  <rect class="box" x="20" y="24" width="190" height="60" rx="8" fill="#f6ecdc" stroke="#8a5a12"/>
+  <text class="t" x="115" y="50">Entity</text>
+  <text class="s" x="115" y="69">input, e.g. dcp:submittedData</text>
+
+  <rect class="box" x="510" y="24" width="190" height="60" rx="8" fill="#f6ecdc" stroke="#8a5a12"/>
+  <text class="t" x="605" y="50">Entity</text>
+  <text class="s" x="605" y="69">output, e.g. dcp:curatedData</text>
+
+  <rect class="box" x="20" y="236" width="190" height="60" rx="8" fill="#e6edf5" stroke="#0f5c8c"/>
+  <text class="t" x="115" y="262">Agent</text>
+  <text class="s" x="115" y="281">Person, Organization, Software</text>
+
+  <rect class="box" x="510" y="236" width="190" height="60" rx="8" fill="#efe6f5" stroke="#6b3f8f"/>
+  <text class="t" x="605" y="262">Role</text>
+  <text class="s" x="605" y="281">e.g. dcp:dataCurator</text>
+
+  <line x1="290" y1="140" x2="212" y2="82" marker-end="url(#arr)"/>
+  <line x1="430" y1="140" x2="508" y2="82" marker-end="url(#arr)"/>
+  <line x1="290" y1="180" x2="212" y2="238" marker-end="url(#arr)"/>
+  <line x1="430" y1="180" x2="508" y2="238" marker-end="url(#arr)"/>
+
+  <text class="e" x="251" y="115">prov:used</text>
+  <text class="e" x="469" y="115">prov:generated</text>
+  <text class="e" x="251" y="214">prov:wasAssociatedWith</text>
+  <text class="e" x="469" y="214">prov:hadRole</text>
+</svg>
