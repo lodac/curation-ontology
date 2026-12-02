@@ -80,4 +80,4 @@ Citation metadata for this repository is in [CITATION.cff](CITATION.cff).
 
 ## Contact
 
-Yasuyuki Minamiyama, National Institute of Informatics, Japan (minamiyama@nii.ac.jp). Please report issues and suggestions through [GitHub Issues](https://github.com/lodac/curation-ontology/issues).
+Yasuyuki Minamiyama, Institute of Social Science, The University of Tokyo, Japan (minamiyama@iss.u-tokyo.ac.jp). Please report issues and suggestions through [GitHub Issues](https://github.com/lodac/curation-ontology/issues).
