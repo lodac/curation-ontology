@@ -10,6 +10,6 @@ type: dataset
 authors:
   - given-names: Yasuyuki
     family-names: Minamiyama
-    email: minamiyama@nii.ac.jp
-    affiliation: National Institute of Informatics
+    email: minamiyama@iss.u-tokyo.ac.jp
+    affiliation: Institute of Social Science, The University of Tokyo
     orcid: 'https://orcid.org/0000-0002-7280-3342'
