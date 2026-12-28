@@ -1,12 +1,15 @@
 """Generate the dcp-o HTML specification from the Turtle serialization.
 
-Usage: python3 -I build_spec.py <dcp-o.ttl> <out.html> <figures-dir-name-or-empty>
+Usage: python3 -I build_spec.py <dcp-o.ttl> <out.html> <figures-dir-name-or-empty> [CITATION.cff]
+
+The creator line and "Cite as" are taken from CITATION.cff (default: ./CITATION.cff).
 """
 import sys, html, re
 from urllib.parse import quote
 from rdflib import Graph, URIRef, BNode, Literal
 from rdflib.namespace import RDF, RDFS, OWL, SKOS, DCTERMS
 from rdflib.collection import Collection
+import yaml
 
 PROV = 'http://www.w3.org/ns/prov#'
 FOAF = 'http://xmlns.com/foaf/0.1/'
@@ -206,6 +209,46 @@ meta = {
 }
 
 
+CFF_PATH = sys.argv[4] if len(sys.argv) > 4 else 'CITATION.cff'
+cff = yaml.safe_load(open(CFF_PATH, encoding='utf-8'))
+CFF_URL = 'https://github.com/lodac/curation-ontology/blob/main/CITATION.cff'
+
+
+def cff_creators():
+    out = []
+    for a in cff.get('authors', []):
+        name = ' '.join(x for x in (a.get('given-names'), a.get('family-names')) if x) or a.get('name', '')
+        part = esc(name)
+        if a.get('orcid'):
+            part += f' (<a href="{esc(a["orcid"])}">ORCID</a>)'
+        aff = ', '.join(x for x in (a.get('affiliation'), a.get('country') or 'Japan') if x)
+        out.append(part + ', ' + esc(aff))
+    return '; '.join(out)
+
+
+def cff_citation():
+    names = []
+    for a in cff.get('authors', []):
+        if a.get('family-names'):
+            initials = ' '.join(w[0] + '.' for w in a.get('given-names', '').split())
+            names.append(f"{a['family-names']}, {initials}".strip(', '))
+        else:
+            names.append(a.get('name', ''))
+    who = names[0] if len(names) == 1 else ', '.join(names[:-1]) + ', & ' + names[-1]
+    year = f" ({str(cff['date-released'])[:4]})" if cff.get('date-released') else ''
+    kind = {'dataset': 'Data set', 'software': 'Computer software'}.get(cff.get('type', 'software'), '')
+    title = f"<em>{esc(cff['title'])}</em>"
+    if cff.get('version'):
+        title += f" (Version {esc(str(cff['version']))})"
+    if kind:
+        title += f' [{kind}]'
+    link = cff.get('doi') and f"https://doi.org/{cff['doi']}" or cff.get('url') or cff.get('repository-code')
+    tail = f' <a href="{esc(link)}">{esc(link)}</a>' if link else ''
+    lead = f'{esc(who)}{year}'
+    lead += '' if lead.endswith('.') else '.'
+    return f'{lead} {title}.{tail} (from <a href="{CFF_URL}">CITATION.cff</a>)'
+
+
 def changelog_html(note):
     out, cur = [], None
     for line in str(note).splitlines():
@@ -280,12 +323,12 @@ w(f'''<!DOCTYPE html>
 <dt>Latest version</dt><dd><a href="https://w3id.org/dcp-o">https://w3id.org/dcp-o</a></dd>
 <dt>Previous version</dt><dd><code>{meta["prior"]}</code> (<a href="https://github.com/lodac/curation-ontology/blob/main/src/ontology/data-curation-process-ontology-1.1.1.owl">OWL file</a>)</dd>
 <dt>Namespace</dt><dd><code>https://w3id.org/dcp-o#</code> · preferred prefix <code>dcp:</code></dd>
-<dt>Creator</dt><dd>Yasuyuki Minamiyama (<a href="https://orcid.org/0000-0002-7280-3342">ORCID</a>), National Institute of Informatics, Japan</dd>
+<dt>Creator</dt><dd>{cff_creators()}</dd>
 <dt>Imports</dt><dd><a href="https://www.w3.org/TR/prov-o/">PROV-O</a> (2013-04-30), <a href="http://xmlns.com/foaf/spec/">FOAF</a></dd>
 <dt>Download</dt><dd><a href="dcp-o.ttl">Turtle</a> · <a href="dcp-o.rdf">RDF/XML</a> · <a href="dcp-o.owl">OWL/XML</a> · <a href="dcp-o.jsonld">JSON-LD</a></dd>
 <dt>Source</dt><dd><a href="https://github.com/lodac/curation-ontology">github.com/lodac/curation-ontology</a> · <a href="https://github.com/lodac/curation-ontology/issues">Issues</a></dd>
 <dt>License</dt><dd><a href="https://creativecommons.org/publicdomain/zero/1.0/">CC0 1.0 Universal</a></dd>
-<dt>Cite as</dt><dd>{text(meta["cite"])}</dd>
+<dt>Cite as</dt><dd>{cff_citation()}</dd>
 </dl>
 </header>
 
@@ -453,5 +496,5 @@ w('''<section id="references"><h2>B. References</h2>
 </body>
 </html>''')
 
-open(out, 'w', encoding='utf-8').write('\n'.join(H))
+open(out, 'w', encoding='utf-8').write('\n'.join(H) + '\n')
 print('classes', len(classes), counts)

@@ -2,7 +2,7 @@
 
 Scripts that generate the published files in `docs/` from the OWL/XML source in `src/ontology/`.
 
-Requirements: Python 3.9+ and `rdflib` (`pip install rdflib`).
+Requirements: Python 3.9+, `rdflib` and `pyyaml` (`pip install rdflib pyyaml`).
 
 ```sh
 VERSION=2.0.0
@@ -15,9 +15,9 @@ python3 tools/owx2rdf.py $SRC docs/$VERSION dcp-o
 cp $SRC docs/dcp-o.owl
 cp $SRC docs/$VERSION/dcp-o.owl
 
-# HTML specification
-python3 tools/build_spec.py docs/dcp-o.ttl docs/index.html figures
-python3 tools/build_spec.py docs/dcp-o.ttl docs/$VERSION/index.html ../figures
+# HTML specification (creator and "Cite as" come from CITATION.cff)
+python3 tools/build_spec.py docs/dcp-o.ttl docs/index.html figures CITATION.cff
+python3 tools/build_spec.py docs/dcp-o.ttl docs/$VERSION/index.html ../figures CITATION.cff
 ```
 
 `owx2rdf.py` converts only the OWL/XML constructs that dcp-o uses and stops with an error on anything else. If a future version adds new constructs (for example data properties), extend the converter or export the serializations from Protégé instead.
